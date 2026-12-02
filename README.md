@@ -37,7 +37,38 @@ Liderei produto, tecnologia e marketing como CEO da DOMO Assessoria Pedagógica 
 
 ## English
 
-Founder and CEO of [Reaper](https://reapers.tech), a Brazilian platform for communities with text, voice, video and screen sharing, built with its own end-to-end encryption for DMs, voice and video calls. I am a software engineer and electrical engineer, and the tech lead of the whole stack: server, web, Windows and Android apps, native media engine and infrastructure.
+Founder and CEO of **[Reaper](https://reapers.tech)**. Software engineer and electrical engineer.
+
+I am the tech lead of the whole platform: server, web app, Windows app, Android app, native media engine and infrastructure. I design the architecture, review every change that goes to production and ship every release.
+
+### Reaper
+
+A Brazilian platform for communities with text, voice, video and screen sharing, built for gamers and creators.
+
+- Reaper's own continuous stream encryption, created in house
+- Direct messages, voice and video calls with end-to-end encryption
+- Post-quantum protection
+- Native media engine for screen sharing and clips
+- Apps for Windows, Android and the browser
+- Built for LGPD and Brazil's ECA Digital from day one
+
+[reapers.tech](https://reapers.tech) · [Instagram @reaperapp](https://instagram.com/reaperapp) · [Join the team](https://reapers.tech/sobre/trabalhe-conosco)
+
+### Engineering
+
+| Area | What I use every day |
+| --- | --- |
+| Languages | TypeScript, Go, Kotlin, Python, SQL |
+| Server | Node.js, Fastify, PostgreSQL, Valkey, WebSocket |
+| Real time | WebRTC, SFU, hardware video encoding, bandwidth control |
+| Interface | React, Vite, PWA, i18n in Portuguese and English |
+| Desktop and mobile | Electron, native Go on Windows, Android |
+| Infrastructure | Linux, Docker, Cloudflare, encrypted backups, observability |
+| Quality | Automated tests per package, load tests, a full test run before every release |
+
+### Before Reaper
+
+I led product, technology and marketing as CEO of DOMO Assessoria Pedagógica and as marketing manager at Grupo Titoneli (Volkswagen). I started working at 14.
 
 ---
 
